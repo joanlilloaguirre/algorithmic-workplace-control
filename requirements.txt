@@ -1,0 +1,15 @@
+# Indicative environment; original notebook metadata records Python 3.12.3.
+# Exact historical versions have not been verified.
+# This is not a reproducible lockfile.
+jupyter
+ipython
+ipywidgets
+pandas
+numpy
+pyreadstat
+matplotlib
+seaborn
+plotly
+scipy
+scikit-learn
+openpyxl
