@@ -14,20 +14,15 @@ This exploratory study examines how public attitudes vary across workplace AI fu
 
 The study uses **26,404 respondents** from Eurobarometer 101.4 (ZA8844), including the Special Eurobarometer 554 module on artificial intelligence and the future of work. The research was developed as part of my postgraduate studies in Human-Centered AI Technologies.
 
+| Respondents | Latent profiles | Final predictors | Macro F1 |
+| :---: | :---: | :---: | :---: |
+| **26,404** | **3** | **58** | **0.592** |
+
 ## Analytical workflow
 
-```mermaid
-flowchart TD
-    A["Eurobarometer 101.4"] --> B["Questionnaire review and variable selection · 151 variables"]
-    B --> C["Route-aware preparation and EDA · 85 columns"]
-    C --> D["One-hot encoding of profile indicators"]
-    D --> E["Gaussian mixture modelling · 3 profiles"]
-    C --> F["58 non-profile predictors"]
-    E --> G["Supervised prediction of profile membership"]
-    F --> G
-    G --> H["Model evaluation and permutation importance"]
-    H --> I["Human-centred interpretation and ethics review"]
-```
+![Research workflow: survey review, data preparation, latent profiling, independent predictors, supervised prediction and human-centred evaluation](figures/research-workflow.svg)
+
+*Figure 1. Adapted CRISP-DM research workflow.*
 
 The adapted CRISP-DM workflow combines questionnaire-led variable selection, route-aware data preparation, exploratory analysis, model-based profiling, supervised prediction and an ethics review. Missingness arising from questionnaire eligibility is treated differently from ordinary missing data.
 
@@ -64,7 +59,9 @@ Permutation feature importance on the test partition (macro F1, five repeats) id
 | 02 | `02_Data_Understanding_Preparation_EDA.ipynb` | Routing, response coding, missingness and exploratory analysis |
 | 03 | `03_Profiling_Modeling_XAI.ipynb` | GMM profiles, supervised learning, leakage review and explainability |
 
-**Notebook access — upon request.** The three original Jupyter notebooks are preserved in full, including their code, methodology and saved outputs. For technical review or professional enquiries, please [contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/). Access requests are considered subject to the applicable Eurobarometer/GESIS data-use conditions and any required authorisation. Until that authorisation is confirmed, the notebooks are not distributed. This public repository contains the research documentation and aggregate results, but no respondent-level datasets.
+### Notebook access — upon request
+
+The three original Jupyter notebooks are preserved in full in a separate private archive, with all code and saved outputs intact. [Request technical review access via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/). Distribution is subject to the applicable Eurobarometer/GESIS data-use conditions and any required authorisation; access will not be granted until that authorisation is confirmed. No respondent-level datasets are distributed here.
 
 - [Data access and workflow notes](docs/data-and-reproduction.md)
 - [Indicative Python dependencies](requirements.txt)
