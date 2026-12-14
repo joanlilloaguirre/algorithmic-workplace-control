@@ -4,7 +4,7 @@
 
 Eurobarometer 101.4 (ZA8844), version 1.0.0, is archived by GESIS. Obtain the data and documentation independently through the [official study record](https://www.gesis.org/en/eurobarometer-data-service/data-and-documentation/standard-special-eb/study-overview/eurobarometer-1014-za8844-april-may-2024) or [persistent DOI](https://doi.org/10.4232/1.14471) and follow the applicable access and reuse conditions.
 
-This repository does not redistribute the source dataset, individual survey responses, or intermediate respondent-level datasets. The original notebooks are not yet included because saved cell outputs require a separate disclosure and reuse review.
+This repository does not redistribute the source dataset, individual survey responses, or intermediate respondent-level datasets. The original notebooks are preserved unchanged in a separate private archive. [Contact the author via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/) to request technical review access. Distribution remains subject to applicable Eurobarometer/GESIS conditions and any required authorisation; access will not be granted until that authorisation is confirmed.
 
 ## Original workflow and file dependencies
 
