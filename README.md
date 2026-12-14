@@ -64,7 +64,7 @@ Permutation feature importance on the test partition (macro F1, five repeats) id
 | 02 | `02_Data_Understanding_Preparation_EDA.ipynb` | Routing, response coding, missingness and exploratory analysis |
 | 03 | `03_Profiling_Modeling_XAI.ipynb` | GMM profiles, supervised learning, leakage review and explainability |
 
-**Availability:** This is the research documentation edition. Original notebooks are retained unchanged and are not yet distributed through this repository because some saved outputs contain respondent-level data. No respondent-level datasets are included.
+**Notebook access — upon request.** The three original Jupyter notebooks are preserved in full, including their code, methodology and saved outputs. For technical review or professional enquiries, please [contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/). Access requests are considered subject to the applicable Eurobarometer/GESIS data-use conditions and any required authorisation. Until that authorisation is confirmed, the notebooks are not distributed. This public repository contains the research documentation and aggregate results, but no respondent-level datasets.
 
 - [Data access and workflow notes](docs/data-and-reproduction.md)
 - [Indicative Python dependencies](requirements.txt)
